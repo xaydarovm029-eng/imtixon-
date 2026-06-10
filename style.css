@@ -1,0 +1,119 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #292557;
+  margin: 0 auto;
+}
+.title {
+  border: 3px solid #00d2ff;
+  background-color: #16132e;
+  width: 1000px;
+  border-radius: 60px;
+}
+
+.yy {
+  padding: 18px;
+  border: 3px dotted #00d2ff;
+  border-radius: 60px;
+  width: 900px;
+  height: 95px;
+  color: #00d2ff;
+  font-size: 45px;
+  background-color: #15132d;
+  text-align: center;
+  margin: 30px auto;
+}
+
+.imgg {
+  border: 2px solid #00d2ff;
+  width: 800px;
+  text-align: center;
+  border-radius: 20px;
+  color: white;
+  background-color: #3a3569;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 20px;
+}
+
+.imgg2 {
+  border-radius: 15px;
+  width: 100px;
+}
+
+.frmm {
+  color: white;
+  padding: 15px;
+  border-left: solid #00d2ff 7px;
+  border-radius: 15px;
+  margin: 20px auto;
+  background-color: #43406e;
+  width: 760px;
+}
+.inp {
+  background-color: #69668c;
+  color: white;
+  width: 410px;
+  height: 30px;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px;
+}
+.kanteyner {
+  background-color: #343251;
+  width: 410px;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 22px;
+}
+
+.lab {
+  padding: 10px;
+  font-size: 25px;
+}
+.tugmacha {
+  background-color: #00d2ff;
+  width: 450px;
+  text-align: center;
+  margin: 20px 185px 20px 185px;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: 100;
+}
+.t10 {
+  color: white;
+}
+table,
+th,
+td {
+  border-collapse: collapse;
+  padding: 15px 15px 15px 15px;
+  margin: 0 auto;
+  width: 950px;
+  text-align: start;
+  font-size: 24px;
+}
+input::placeholder {
+  color: #9f9cb1;
+}
+.green {
+  color: #00ff88;
+}
+
+.natija {
+  background-color: #4a148c;
+}
+.missiya {
+  background-color: #3a1c71;
+}
+td {
+  background-color: #2d2959;
+}
+table {
+  border-radius: 52px;
+}
